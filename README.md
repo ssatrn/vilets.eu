@@ -15,13 +15,7 @@ A personal website for my projects, notes, activity and contact info.
 
 ### `01` — what's on it
 
-- **Home** — intro, current activities and recent updates
-- **Notes** — short writings organized by year
-- **Contact** — email, links and a contact form
-- **Themes** — dark and light mode, with saved preference
-- **Responsive layout** — works on desktop and mobile
-- **Accessibility** — keyboard navigation, reduced motion and print styles
-- **Privacy** — no analytics, tracking or cookies
+- **image** — cool as fuck image
 
 ### `02` — built with
 
