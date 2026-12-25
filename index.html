@@ -63,6 +63,23 @@
       height: auto;
     }
 
+    .mp3-btn {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      z-index: 2;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid #2b3a47;
+      border-radius: 6px;
+      background: var(--bg);
+      color: #8fd0ec;
+      font: 0.8rem/1.2 ui-monospace, Consolas, monospace;
+      text-decoration: none;
+    }
+
+    .mp3-btn:hover,
+    .mp3-btn:focus-visible { border-color: #8fd0ec; }
+
     @media (max-width: 760px) {
       .contour { width: 320px; height: 320px; }
     }
@@ -74,5 +91,7 @@
   <main>
     <img src="attachment-10.gif" alt="">
   </main>
+
+  <a class="mp3-btn" href="mp3.html" target="_blank" rel="noopener">youtube to mp3 &rarr;</a>
 </body>
 </html>
